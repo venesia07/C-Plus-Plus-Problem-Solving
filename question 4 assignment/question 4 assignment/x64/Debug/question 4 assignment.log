@@ -1,0 +1,5 @@
+﻿  question 4 assignment.cpp
+C:\Users\vswar\source\repos\Semester2\question 4 assignment\question 4 assignment\question 4 assignment.cpp(24,32): warning C4244: 'initializing': conversion from 'double' to 'unsigned __int64', possible loss of data
+C:\Users\vswar\source\repos\Semester2\question 4 assignment\question 4 assignment\question 4 assignment.cpp(25,35): warning C4244: 'initializing': conversion from 'double' to 'unsigned __int64', possible loss of data
+C:\Users\vswar\source\repos\Semester2\question 4 assignment\question 4 assignment\question 4 assignment.cpp(36,14): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  question 4 assignment.vcxproj -> C:\Users\vswar\source\repos\Semester2\question 4 assignment\x64\Debug\question 4 assignment.exe
